@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gennaro Giroletta — cybersecurity portfolio covering security operations, investigation and detection engineering.">
+  <title>Gennaro Giroletta | Cybersecurity Portfolio</title>
+  <style>
+    :root { color-scheme: light dark; --accent: #3b82f6; --muted: #9ca3af; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.65 system-ui, sans-serif; }
+    header, main, footer { width: min(960px, 92%); margin: auto; }
+    header { padding: 5rem 0 2rem; }
+    h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.08; margin: .2rem 0 1rem; }
+    h2 { margin-top: 2.5rem; }
+    a { color: var(--accent); }
+    .eyebrow { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
+    .intro { max-width: 720px; font-size: 1.15rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .card { border: 1px solid #8886; border-radius: 12px; padding: 1rem; }
+    .card h3 { margin-top: 0; }
+    .tag { color: var(--muted); font-size: .9rem; }
+    footer { padding: 3rem 0; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Cybersecurity portfolio</p>
+    <h1>Gennaro Giroletta</h1>
+    <p><strong>Security Analyst | Cyber Defence | Enterprise IT</strong></p>
+    <p class="intro">An enterprise IT and infrastructure professional developing practical security operations capability through evidence-led investigations, detection engineering and security automation.</p>
+    <p><a href="https://github.com/UKGG/Cybersecurity-Portfolio">View source repository</a> · <a href="PROFILE.md">About</a> · <a href="certifications/">Learning</a></p>
+  </header>
+  <main>
+    <h2>Selected projects</h2>
+    <section class="grid" aria-label="Portfolio projects">
+      <article class="card">
+        <h3><a href="projects/01-identity-compromise/">Identity compromise investigation</a></h3>
+        <p>Investigate synthetic identity sign-in telemetry using KQL, build a timeline and recommend response actions.</p>
+        <p class="tag">Microsoft Sentinel · Entra ID · KQL</p>
+      </article>
+      <article class="card">
+        <h3><a href="projects/02-brute-force-detection/">Brute-force detection</a></h3>
+        <p>Authentication anomaly detection, threshold design and alert tuning.</p>
+        <p class="tag">SIEM · Detection engineering</p>
+      </article>
+      <article class="card">
+        <h3><a href="projects/03-phishing-investigation/">Phishing investigation</a></h3>
+        <p>Email triage, indicator analysis and containment workflow.</p>
+        <p class="tag">Email security · Incident response</p>
+      </article>
+      <article class="card">
+        <h3><a href="projects/04-endpoint-malware/">Endpoint malware triage</a></h3>
+        <p>Structured review of synthetic endpoint alerts and evidence.</p>
+        <p class="tag">Endpoint security · Triage</p>
+      </article>
+    </section>
+    <h2>Methodology</h2>
+    <p>Each lab documents its assumptions, data sources, queries, findings, uncertainty and recommendations. All scenarios are simulated and use synthetic data; no customer or production telemetry is published.</p>
+    <h2>Professional development</h2>
+    <p>See <a href="certifications/">certifications and learning</a>. In-progress study is not presented as a completed certification.</p>
+  </main>
+  <footer>© Gennaro Giroletta · Educational portfolio · <a href="https://github.com/UKGG">GitHub</a></footer>
+</body>
+</html>
