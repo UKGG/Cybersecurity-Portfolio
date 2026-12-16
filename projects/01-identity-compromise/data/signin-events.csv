@@ -1,0 +1,8 @@
+TimeGenerated,UserPrincipalName,IPAddress,Location,AppDisplayName,ResultType,ResultDescription,DeviceDetail,ConditionalAccessStatus
+2026-12-10T08:02:00Z,alex.morgan@example.test,198.51.100.24,London,Office Portal,50126,Invalid username or password,Windows-Managed,failure
+2026-12-10T08:03:00Z,alex.morgan@example.test,198.51.100.24,London,Office Portal,50126,Invalid username or password,Windows-Managed,failure
+2026-12-10T08:04:00Z,alex.morgan@example.test,198.51.100.24,London,Office Portal,50126,Invalid username or password,Windows-Managed,failure
+2026-12-10T08:06:00Z,alex.morgan@example.test,198.51.100.24,London,Office Portal,50126,Invalid username or password,Windows-Managed,failure
+2026-12-10T08:14:00Z,alex.morgan@example.test,203.0.113.77,Amsterdam,Office Portal,0,Success,Unknown,success
+2026-12-10T08:19:00Z,alex.morgan@example.test,203.0.113.77,Amsterdam,SharePoint Online,0,Success,Unknown,success
+2026-12-10T08:27:00Z,jamie.lee@example.test,198.51.100.24,London,Office Portal,50126,Invalid username or password,Windows-Managed,failure
