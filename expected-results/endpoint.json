@@ -1,0 +1,13 @@
+{
+  "case": "LAB-END-004",
+  "process_guid": "P-101",
+  "host": "WIN-LAB-01",
+  "event_ids": [
+    1,
+    11,
+    3,
+    5
+  ],
+  "correlated_events": 4,
+  "total_hosts": 2
+}

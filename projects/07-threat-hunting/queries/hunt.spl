@@ -1,0 +1,4 @@
+search index=lab sourcetype=synthetic_process InitiatingProcessFileName="OfficeViewer.exe" IsSigned="false"
+| stats count AS Hits values(DeviceName) AS Hosts min(_time) AS FirstSeen max(_time) AS LastSeen BY FileName
+| convert ctime(FirstSeen) ctime(LastSeen)
+| sort - Hits

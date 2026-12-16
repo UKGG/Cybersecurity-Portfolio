@@ -1,0 +1,9 @@
+UTC,Evidence,Observation
+08:02-08:06,signin-events.csv,Four failures for Alex from 198.51.100.24
+08:14,signin-events.csv,Success from 203.0.113.77 with unknown device
+08:16,audit-events.csv,Office Portal session observed
+08:19,signin-events.csv,SharePoint Online success
+08:21,audit-events.csv,One file-read event
+08:27,signin-events.csv,Jamie failed sign-in from first source
+08:35,audit-events.csv,Alex denies new session
+08:42,audit-events.csv,Containment requested (not executed)

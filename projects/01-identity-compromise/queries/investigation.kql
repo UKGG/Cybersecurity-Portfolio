@@ -1,47 +1,29 @@
-// Project 01 — Identity compromise investigation
-// Synthetic lab data. Adapt table/column names to your Sentinel connector schema.
-
-// 1. Review recent sign-in activity for the account.
+// Execute each query separately. Native SigninLogs schema; examples not executed against Azure.
+// Use fixed UTC range for lab replay; for live use replace with a bounded incident window.
+// 1. Account timeline
 SigninLogs
-| where TimeGenerated > ago(24h)
+| where TimeGenerated between (datetime(2026-12-10T08:00:00Z) .. datetime(2026-12-10T09:00:00Z))
 | where UserPrincipalName =~ "alex.morgan@example.test"
-| project TimeGenerated, UserPrincipalName, IPAddress, Location,
-          AppDisplayName, ResultType, ResultDescription,
-          DeviceDetail, ConditionalAccessStatus
+| project TimeGenerated, UserPrincipalName, IPAddress, ResultType, AppDisplayName, Location, DeviceDetail, ConditionalAccessStatus, AuthenticationRequirement, CorrelationId
 | order by TimeGenerated asc
 
-// 2. Count failed and successful events by source address.
-// A burst of failures is a lead for investigation, not proof of compromise.
+// 2. Compare source addresses, successful events and failures
 SigninLogs
-| where TimeGenerated > ago(24h)
+| where TimeGenerated between (datetime(2026-12-10T08:00:00Z) .. datetime(2026-12-10T09:00:00Z))
 | where UserPrincipalName =~ "alex.morgan@example.test"
-| summarize
-    Failed = countif(ResultType != "0"),
-    Successful = countif(ResultType == "0"),
-    FirstSeen = min(TimeGenerated),
-    LastSeen = max(TimeGenerated)
-  by IPAddress, Location
+| summarize Failed=countif(ResultType != "0"), Successful=countif(ResultType == "0"), FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated) by IPAddress, Location
 | order by Failed desc
 
-// 3. Find identities with repeated failures followed by a success.
-// Tune the threshold and time window to your environment and baseline.
-SigninLogs
-| where TimeGenerated > ago(24h)
-| summarize
-    Failed = countif(ResultType != "0"),
-    Successful = countif(ResultType == "0"),
-    FirstEvent = min(TimeGenerated),
-    LastEvent = max(TimeGenerated)
-  by UserPrincipalName, IPAddress
-| where Failed >= 3 and Successful >= 1
-| order by Failed desc
-
-// 4. Review successful sign-ins from unfamiliar source addresses.
-// "Unfamiliar" requires an established baseline; this query is only a starting point.
-SigninLogs
-| where TimeGenerated > ago(7d)
-| where ResultType == "0"
-| summarize Events=count(), Apps=make_set(AppDisplayName),
-            FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated)
-  by UserPrincipalName, IPAddress, Location
-| order by LastSeen desc
+// 3. Correlate failures and later successes for the same user, including changes in IP
+let Events = SigninLogs
+| where TimeGenerated between (datetime(2026-12-10T08:00:00Z) .. datetime(2026-12-10T09:00:00Z))
+| project TimeGenerated, UserPrincipalName, IPAddress, ResultType;
+let Failures = Events | where ResultType != "0"
+| summarize Failures=count(), LastFailure=max(TimeGenerated) by UserPrincipalName, FailureIP=IPAddress
+| where Failures >= 3;
+let Successes = Events | where ResultType == "0"
+| project UserPrincipalName, SuccessTime=TimeGenerated, SuccessIP=IPAddress;
+Failures | join kind=inner Successes on UserPrincipalName
+| where SuccessTime between (LastFailure .. LastFailure + 30m)
+| project UserPrincipalName, FailureIP, Failures, LastFailure, SuccessIP, SuccessTime
+| order by SuccessTime asc

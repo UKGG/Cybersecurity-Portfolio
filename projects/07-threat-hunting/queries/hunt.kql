@@ -1,0 +1,14 @@
+// Offline lab custom schema example. Configure SyntheticProcessEvents_CL with these columns/types first.
+// Do not assume IsSigned exists in native Defender DeviceProcessEvents.
+SyntheticProcessEvents_CL
+| where TimeGenerated between (datetime(2026-12-13T14:00:00Z) .. datetime(2026-12-13T15:00:00Z))
+| where InitiatingProcessFileName =~ "OfficeViewer.exe" and IsSigned == false
+| summarize Hits=count(), FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated), Hosts=make_set(DeviceName) by FileName
+| order by Hits desc
+
+// Native Defender XDR starting point; signature validation requires further enrichment.
+DeviceProcessEvents
+| where Timestamp > ago(1d)
+| where InitiatingProcessFileName =~ "OfficeViewer.exe"
+| summarize Hits=count(), Hosts=make_set(DeviceName), FirstSeen=min(Timestamp), LastSeen=max(Timestamp) by FileName, SHA256
+| order by Hits asc

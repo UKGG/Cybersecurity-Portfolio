@@ -1,0 +1,14 @@
+From: Example Billing <billing@support-example.test>
+To: accounts@example.test
+Reply-To: review@billing-example.test
+Subject: Action required: invoice review (synthetic exercise)
+Date: Fri, 11 Dec 2026 10:05:00 +0000
+Message-ID: <LAB-PHISH-003@example.test>
+Received: from sender.example.test (192.0.2.73) by mail.example.test; Fri, 11 Dec 2026 10:05:00 +0000
+Authentication-Results: mail.example.test; spf=fail smtp.mailfrom=support-example.test; dkim=none; dmarc=fail header.from=support-example.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+TRAINING SIMULATION — not delivered to real recipients.
+The message asks the recipient to review an invoice at hxxps://billing-example[.]test/review.
+Do not resolve or visit the defanged URL. No attachment is included.

@@ -1,0 +1,28 @@
+{
+  "input_count": 4,
+  "duplicates": 1,
+  "recommendations": [
+    {
+      "case_id": "LAB-ALERT-001",
+      "entity": "alex@example.test",
+      "queue": "priority",
+      "recommendation": "Escalate and request approved containment review",
+      "requires_human_approval": true
+    },
+    {
+      "case_id": "LAB-ALERT-002",
+      "entity": "WIN-LAB-01",
+      "queue": "standard",
+      "recommendation": "Investigate and document findings",
+      "requires_human_approval": true
+    },
+    {
+      "case_id": "LAB-ALERT-003",
+      "entity": "192.0.2.10",
+      "queue": "manual-review",
+      "recommendation": "Collect and validate evidence",
+      "requires_human_approval": true
+    }
+  ],
+  "actions_executed": 0
+}

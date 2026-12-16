@@ -1,15 +1,24 @@
-# Certifications and professional development
+# Certifications & professional development
 
-This page distinguishes completed credentials from active study. Update each status only when it is accurate and verifiable.
+This portfolio does not claim unverified credentials. Update completed qualifications only after confirming the exact official title, award date and credential verification URL.
 
-## Current learning
-- Microsoft SC-500: security-focused learning and preparation (in progress; not claimed as passed).
-- Microsoft security technologies: Sentinel, Defender, Entra ID and cloud security concepts.
+## Current development
+- Cloud and security engineering: Microsoft SC-500 study and practical Microsoft security learning.
+- SOC monitoring, incident response, detection engineering, identity security and network analysis.
 
-## Credentials
-Add completed certifications here with the exact title, awarding organisation, issue date and credential URL where available.
+## Recommended learning platforms
+| Platform | Focus |
+|---|---|
+| [Microsoft Learn](https://learn.microsoft.com/) | Sentinel, Defender XDR, Entra ID, Azure security |
+| [TryHackMe](https://tryhackme.com/) | Structured SOC learning pathways |
+| [Hack The Box Academy](https://academy.hackthebox.com/) | Defensive security and SOC training |
+| [CyberDefenders](https://cyberdefenders.org/) | Digital forensics and incident analysis |
+| [Blue Team Labs Online](https://blueteamlabs.online/) | Defensive lab investigations |
+| [LetsDefend](https://letsdefend.io/) | Simulated security operations |
 
-## Learning principles
-- Prefer official Microsoft Learn material for Microsoft certification preparation.
-- Reinforce theory with authorised labs and documented investigation exercises.
-- Keep certification preparation separate from completed credentials.
+## Credential checklist
+- [ ] Add verified Microsoft credentials and official links.
+- [ ] Add verified ISC2 or other credentials, if completed.
+- [ ] Add completed lab/course records only when independently performed.
+
+Do not present study as certification. Do not upload personal certificate information unless you want it public.

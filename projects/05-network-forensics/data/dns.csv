@@ -1,0 +1,3 @@
+UTC,uid,id.orig_h,query,answers,rcode_name
+2026-12-12T11:59:55Z,D1,192.0.2.10,telemetry.example.test,203.0.113.90,NOERROR
+2026-12-12T12:04:55Z,D2,192.0.2.11,updates.example.test,198.51.100.3,NOERROR

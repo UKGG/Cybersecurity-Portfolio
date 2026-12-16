@@ -1,0 +1,5 @@
+TimeGenerated,UserPrincipalName,EventType,Detail,Source
+2026-12-10T08:16:00Z,alex.morgan@example.test,AppAccess,Office Portal session observed,simulated-audit
+2026-12-10T08:21:00Z,alex.morgan@example.test,FileAccess,Read operation recorded for PROJECT-DEMO.docx,simulated-audit
+2026-12-10T08:35:00Z,alex.morgan@example.test,UserValidation,User denies Amsterdam session via trusted channel,simulated-analyst
+2026-12-10T08:42:00Z,alex.morgan@example.test,ContainmentRequested,Session revocation and credential reset requested for approval,simulated-analyst

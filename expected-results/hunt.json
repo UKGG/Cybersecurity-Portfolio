@@ -1,0 +1,12 @@
+{
+  "case": "LAB-HUNT-007",
+  "total_events": 5,
+  "hits": 2,
+  "hosts": [
+    "WIN-LAB-01",
+    "WIN-LAB-03"
+  ],
+  "file_names": [
+    "DemoHelper.exe"
+  ]
+}

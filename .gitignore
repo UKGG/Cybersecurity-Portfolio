@@ -13,3 +13,9 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+
+# Local-only investigation artefacts (commit deliberately sanitised evidence instead)
+local-evidence/
+*.evtx
+*.pcap
+*.pcapng

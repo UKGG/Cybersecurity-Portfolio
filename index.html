@@ -1,65 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gennaro Giroletta — cybersecurity portfolio covering security operations, investigation and detection engineering.">
-  <title>Gennaro Giroletta | Cybersecurity Portfolio</title>
-  <style>
-    :root { color-scheme: light dark; --accent: #3b82f6; --muted: #9ca3af; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font: 16px/1.65 system-ui, sans-serif; }
-    header, main, footer { width: min(960px, 92%); margin: auto; }
-    header { padding: 5rem 0 2rem; }
-    h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.08; margin: .2rem 0 1rem; }
-    h2 { margin-top: 2.5rem; }
-    a { color: var(--accent); }
-    .eyebrow { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
-    .intro { max-width: 720px; font-size: 1.15rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-    .card { border: 1px solid #8886; border-radius: 12px; padding: 1rem; }
-    .card h3 { margin-top: 0; }
-    .tag { color: var(--muted); font-size: .9rem; }
-    footer { padding: 3rem 0; color: var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gennaro Giroletta — Enterprise IT and cybersecurity portfolio with eight simulated SOC investigations and practical labs.">
+<title>Gennaro Giroletta | Cyber Defence Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#07121c;--panel:#101f2c;--panel-hover:#142c3d;--line:#2b4354;--text:#e9f3f7;--muted:#a5bac7;--teal:#6be5cd;--blue:#94bfff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--teal);text-underline-offset:.22em}a:focus-visible{outline:2px solid var(--teal);outline-offset:4px}.wrap{max-width:1140px;margin:auto;padding:0 28px}.nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:20px 0;gap:16px;flex-wrap:wrap}.brand{font-weight:760;color:var(--text);text-decoration:none}.navlinks{display:flex;gap:20px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:.9rem}
+.hero{padding:76px 0 52px;display:grid;grid-template-columns:1.6fr 1fr;gap:42px;align-items:center}.hero h1{line-height:1.03;font-size:clamp(2.8rem,6vw,5.25rem);letter-spacing:-.055em;margin:12px 0 18px}.eyebrow{letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:700;font-size:.76rem}.lead{font-size:1.15rem;color:var(--muted);max-width:650px}.hero h2{font-size:1.19rem;margin:0;color:var(--blue)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:7px;border:1px solid var(--line);text-decoration:none;color:var(--text);font-weight:650}.primary{background:var(--teal);color:#071b22;border-color:var(--teal)}.summary{padding:25px;border:1px solid var(--line);background:linear-gradient(155deg,#153346,#0e202e 55%);border-radius:16px}.summary strong{display:block;font-size:2.7rem;line-height:1.1;color:var(--teal)}.summary p{margin:4px 0 18px;color:var(--muted)}.summary hr{border:0;border-top:1px solid var(--line);margin:20px 0}.summary .list{margin:0;padding-left:1.25rem;color:var(--text)}
+section{margin:40px 0 64px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}.sectionhead h2{font-size:clamp(1.55rem,3vw,2.1rem);margin:0;letter-spacing:-.035em}.sectionhead p{margin:0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;transition:background .15s, border-color .15s}.card:hover{background:var(--panel-hover);border-color:var(--teal)}.card .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.76rem;color:var(--muted)}.status{color:var(--teal);border:1px solid #315b57;padding:3px 9px;border-radius:20px}.card h3{font-size:1.23rem;letter-spacing:-.02em;line-height:1.3;margin:15px 0 8px}.card p{color:var(--muted);margin:0 0 16px}.card .tools{font-size:.8rem;color:var(--blue);margin:auto 0 18px}.card a{font-weight:700;text-decoration:none;align-self:flex-start}.notice{border-left:3px solid var(--teal);background:var(--panel);padding:18px 20px;border-radius:0 10px 10px 0;color:var(--muted);margin-bottom:36px}.notice strong{color:var(--text)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--panel)}.step h3{font-size:1rem;color:var(--teal);margin:0 0 6px}.step p{color:var(--muted);margin:0;font-size:.9rem}footer{border-top:1px solid var(--line);padding:26px 0 42px;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){.wrap{padding:0 18px}.hero{grid-template-columns:1fr;padding:45px 0 28px;gap:22px}.grid,.steps{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.nav{align-items:flex-start}.navlinks{gap:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
-<body>
-  <header>
-    <p class="eyebrow">Cybersecurity portfolio</p>
-    <h1>Gennaro Giroletta</h1>
-    <p><strong>Security Analyst | Cyber Defence | Enterprise IT</strong></p>
-    <p class="intro">An enterprise IT and infrastructure professional developing practical security operations capability through evidence-led investigations, detection engineering and security automation.</p>
-    <p><a href="https://github.com/UKGG/Cybersecurity-Portfolio">View source repository</a> · <a href="PROFILE.md">About</a> · <a href="certifications/">Learning</a></p>
-  </header>
-  <main>
-    <h2>Selected projects</h2>
-    <section class="grid" aria-label="Portfolio projects">
-      <article class="card">
-        <h3><a href="projects/01-identity-compromise/">Identity compromise investigation</a></h3>
-        <p>Investigate synthetic identity sign-in telemetry using KQL, build a timeline and recommend response actions.</p>
-        <p class="tag">Microsoft Sentinel · Entra ID · KQL</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/02-brute-force-detection/">Brute-force detection</a></h3>
-        <p>Authentication anomaly detection, threshold design and alert tuning.</p>
-        <p class="tag">SIEM · Detection engineering</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/03-phishing-investigation/">Phishing investigation</a></h3>
-        <p>Email triage, indicator analysis and containment workflow.</p>
-        <p class="tag">Email security · Incident response</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/04-endpoint-malware/">Endpoint malware triage</a></h3>
-        <p>Structured review of synthetic endpoint alerts and evidence.</p>
-        <p class="tag">Endpoint security · Triage</p>
-      </article>
-    </section>
-    <h2>Methodology</h2>
-    <p>Each lab documents its assumptions, data sources, queries, findings, uncertainty and recommendations. All scenarios are simulated and use synthetic data; no customer or production telemetry is published.</p>
-    <h2>Professional development</h2>
-    <p>See <a href="certifications/">certifications and learning</a>. In-progress study is not presented as a completed certification.</p>
-  </main>
-  <footer>© Gennaro Giroletta · Educational portfolio · <a href="https://github.com/UKGG">GitHub</a></footer>
-</body>
-</html>
+<body><div class="wrap">
+<nav class="nav" aria-label="Main navigation"><a href="#top" class="brand">Gennaro Giroletta</a><div class="navlinks"><a href="#projects">Projects</a><a href="#methodology">Methodology</a><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/certifications">Learning</a><a href="https://github.com/UKGG">GitHub</a></div></nav>
+<header class="hero" id="top">
+<div><div class="eyebrow">Cybersecurity portfolio</div><h1>Gennaro<br>Giroletta</h1><h2>Enterprise IT & Infrastructure · Cyber Defence · Security Operations</h2><p class="lead">Evidence-led security investigations, identity and endpoint analysis, detection engineering and practical automation. A portfolio built to support my transition into advanced SOC and cyber event analysis.</p><div class="actions"><a class="btn primary" href="#projects">Explore projects</a><a class="btn" href="https://github.com/UKGG/Cybersecurity-Portfolio">View GitHub repository</a></div></div>
+<aside class="summary" aria-label="Portfolio overview"><strong>8</strong><p>Documented security projects</p><hr><div class="eyebrow">Core focus</div><ul class="list"><li>Incident triage & response</li><li>Microsoft security and identity</li><li>Threat hunting & detection</li><li>Defensive automation</li></ul></aside>
+</header>
+<div class="notice"><strong>Transparent by design.</strong> All scenarios and evidence are synthetic. The home-lab architecture is a plan; no live deployment or professional incident is claimed. Repository includes local reproducibility tests.</div>
+<main>
+<section id="projects"><div class="sectionhead"><h2>Security operations projects</h2><p>Investigations · detections · lab design</p></div>
+<div class="grid"><article class="card"><div class="meta"><span>01 / Intermediate</span><span class="status">Simulated exercise</span></div><h3>Identity compromise investigation</h3><p>Correlate sign-ins, audit events and user validation. Assess suspected unauthorised access.</p><div class="tools">Microsoft Sentinel · Entra ID · Defender XDR · KQL</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/01-identity-compromise">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>02 / Intermediate</span><span class="status">Simulated exercise</span></div><h3>Brute-force &amp; password-spray detection</h3><p>Design and tune a 15-minute failure rule with positive and negative tests.</p><div class="tools">Microsoft Sentinel · KQL · Python</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/02-brute-force-detection">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>03 / Beginner</span><span class="status">Simulated exercise</span></div><h3>Phishing email investigation</h3><p>Preserve headers, review authentication and scope delivered messages.</p><div class="tools">Email headers · VirusTotal · urlscan.io</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/03-phishing-investigation">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>04 / Intermediate</span><span class="status">Simulated exercise</span></div><h3>Endpoint malware triage</h3><p>Reconstruct a process chain across file, process and network telemetry.</p><div class="tools">Sysmon · Windows events · Defender XDR</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/04-endpoint-malware">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>05 / Intermediate</span><span class="status">Simulated exercise</span></div><h3>Network traffic forensics</h3><p>Identify periodic outbound flows and assess alternative explanations.</p><div class="tools">Wireshark · Zeek · Python</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/05-network-forensics">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>06 / Advanced</span><span class="status">Simulated exercise</span></div><h3>SOC automation &amp; response</h3><p>Build an offline alert triage workflow with duplicate handling and approval gates.</p><div class="tools">Python · PowerShell · SOAR</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/06-soar-automation">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>07 / Advanced</span><span class="status">Simulated exercise</span></div><h3>Threat hunting &amp; detection engineering</h3><p>Test a hunt hypothesis across hosts and convert it into detection logic.</p><div class="tools">KQL · Splunk SPL · MITRE ATT&CK</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/07-threat-hunting">Read case and evidence &rarr;</a></article><article class="card"><div class="meta"><span>08 / Advanced</span><span class="status">Lab design</span></div><h3>Enterprise SOC home lab</h3><p>Plan a secure isolated Wazuh and Microsoft security lab; validate a sample pipeline.</p><div class="tools">Wazuh · Windows · Ubuntu · Sentinel</div><a href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/projects/08-soc-home-lab">Read case and evidence &rarr;</a></article></div></section>
+<section id="methodology"><div class="sectionhead"><h2>Investigation methodology</h2><p>From telemetry to defensible decisions</p></div><div class="steps"><article class="step"><h3>Validate & scope</h3><p>Establish time window, event source, affected identities and assets.</p></article><article class="step"><h3>Correlate & assess</h3><p>Build timeline, test alternatives and document confidence and impact.</p></article><article class="step"><h3>Respond & improve</h3><p>Recommend authorised containment, recovery and detection tuning.</p></article></div><div class="actions"><a class="btn" href="https://github.com/UKGG/Cybersecurity-Portfolio/blob/main/PRACTICE-PLAN.md">Practice &amp; interview plan</a><a class="btn" href="https://github.com/UKGG/Cybersecurity-Portfolio/tree/main/tools">Reproduce offline</a><a class="btn" href="https://github.com/UKGG/Cybersecurity-Portfolio/blob/main/PROFILE.md">Professional profile</a></div></section>
+</main>
+<footer>Gennaro Giroletta · Educational cybersecurity portfolio · <a href="https://github.com/UKGG/Cybersecurity-Portfolio">GitHub source</a></footer>
+</div></body></html>

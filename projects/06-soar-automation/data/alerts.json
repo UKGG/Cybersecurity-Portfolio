@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "LAB-ALERT-001",
+    "category": "identity",
+    "severity": "high",
+    "evidence_count": 3,
+    "entity": "alex@example.test"
+  },
+  {
+    "case_id": "LAB-ALERT-001",
+    "category": "identity",
+    "severity": "high",
+    "evidence_count": 3,
+    "entity": "alex@example.test"
+  },
+  {
+    "case_id": "LAB-ALERT-002",
+    "category": "endpoint",
+    "severity": "medium",
+    "evidence_count": 2,
+    "entity": "WIN-LAB-01"
+  },
+  {
+    "case_id": "LAB-ALERT-003",
+    "category": "network",
+    "severity": "high",
+    "evidence_count": 0,
+    "entity": "192.0.2.10"
+  }
+]

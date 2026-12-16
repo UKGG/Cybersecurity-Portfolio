@@ -1,0 +1,5 @@
+Type,Value,Source,Reputation
+Domain,support-example.test,From header,Reserved synthetic domain; not queried
+Domain,billing-example.test,Reply-To and defanged body,Reserved synthetic domain; not queried
+IPv4,192.0.2.73,Received header,Documentation IP; not queried
+URL,hxxps://billing-example[.]test/review,Body,Defanged synthetic value; not queried

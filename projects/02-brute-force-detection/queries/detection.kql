@@ -1,0 +1,14 @@
+// Scheduled Sentinel-style candidate query (native SigninLogs; run in authorised workspace)
+SigninLogs
+| where TimeGenerated > ago(24h)
+| where ResultType != "0"
+| summarize FailedAttempts=count(), TargetedUsers=dcount(UserPrincipalName), Users=make_set(UserPrincipalName, 25) by IPAddress, bin(TimeGenerated, 15m)
+| where FailedAttempts >= 10
+| order by FailedAttempts desc
+
+// For fixed laboratory replay use native-table equivalent data and the fixed UTC range.
+SigninLogs
+| where TimeGenerated between (datetime(2026-12-11T09:00:00Z) .. datetime(2026-12-11T10:00:00Z))
+| where IPAddress == "198.51.100.50"
+| project TimeGenerated, UserPrincipalName, IPAddress, ResultType, AppDisplayName, ConditionalAccessStatus
+| order by TimeGenerated asc

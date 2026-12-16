@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-12-14T09:00:00Z",
+    "host": "WIN-LAB-01",
+    "source": "sysmon",
+    "severity": "medium",
+    "message": "Synthetic process creation"
+  },
+  {
+    "timestamp": "2026-12-14T09:01:00Z",
+    "host": "UBUNTU-LAB-01",
+    "source": "auth",
+    "severity": "low",
+    "message": "Synthetic failed laboratory sign-in"
+  },
+  {
+    "timestamp": "2026-12-14T09:03:00Z",
+    "host": "WIN-LAB-01",
+    "source": "sysmon",
+    "severity": "medium",
+    "message": "Synthetic file creation"
+  }
+]

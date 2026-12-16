@@ -1,0 +1,10 @@
+{
+  "case": "LAB-PHISH-003",
+  "from": "Example Billing <billing@support-example.test>",
+  "reply_to": "review@billing-example.test",
+  "authentication_results": "mail.example.test; spf=fail smtp.mailfrom=support-example.test; dkim=none; dmarc=fail header.from=support-example.test",
+  "unique_recipients": 2,
+  "delivery_records": 1,
+  "quarantine_records": 1,
+  "clicks_observed": 0
+}

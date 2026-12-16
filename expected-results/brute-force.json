@@ -1,0 +1,14 @@
+{
+  "case": "LAB-AUTH-002",
+  "events": 16,
+  "threshold": 10,
+  "alerts": [
+    {
+      "ip": "198.51.100.50",
+      "bin": "2026-12-11T09:00:00+00:00",
+      "failures": 12,
+      "targeted_users": 3,
+      "successes_in_sample": 1
+    }
+  ]
+}

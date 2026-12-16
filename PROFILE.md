@@ -1,23 +1,19 @@
 # Gennaro Giroletta
 
-**Security Analyst | Cyber Defence | Enterprise IT**
+**Enterprise IT & Infrastructure | Cyber Defence | Security Operations**
 
-I bring an enterprise IT and infrastructure background, with experience supporting workplace technology, endpoints, identity services and business-critical environments. I am building practical security operations capability through hands-on labs focused on investigation, detection and response.
+I bring enterprise IT operations and infrastructure experience across endpoint, workplace, identity and business-critical support. My focus is on translating incident triage, escalation, troubleshooting and root-cause analysis into practical security operations skills.
 
-## Technical interests
-- Microsoft Sentinel and KQL
-- Microsoft Defender XDR and endpoint security
-- Microsoft Entra ID identity protection
-- Incident triage, investigation and response
-- MITRE ATT&CK, threat hunting and detection engineering
-- PowerShell and Python for security workflows
+## Security focus
+- Microsoft Sentinel, KQL and cloud security monitoring
+- Microsoft Entra ID identity and access security, MFA and Conditional Access
+- Defender XDR and endpoint security, Sysmon and Windows event telemetry
+- Investigation, incident response, threat hunting and detection engineering
+- Python and PowerShell automation with approval and audit controls
 
-## Approach
-I focus on evidence-led investigation: establish scope, validate telemetry, build a timeline, assess impact, document confidence and recommend proportionate containment and recovery actions.
+## Portfolio approach
+I use simulated and authorised lab scenarios to practise evidence-led investigation. I distinguish observations, hypotheses, confidence and business impact; preserve evidence; and recommend proportionate responses with human approval.
 
-## Links
-- GitHub: https://github.com/UKGG
-- LinkedIn: add URL
-- CV: add link if publishing publicly
+I am developing hands-on SOC capability and working towards Senior SOC Analyst / Cyber Event Analyst opportunities. The projects are training examples, not claims of live professional incident investigations.
 
-*This profile describes areas of experience and current development. Individual portfolio exercises are simulated unless explicitly stated otherwise.*
+[GitHub profile](https://github.com/UKGG) · [Portfolio projects](projects/README.md) · [Professional development](certifications/)

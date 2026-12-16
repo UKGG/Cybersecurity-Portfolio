@@ -1,0 +1,16 @@
+{
+  "case": "LAB-NET-005",
+  "connections": 6,
+  "intervals_seconds": [
+    60,
+    60,
+    60,
+    60,
+    60
+  ],
+  "originator_bytes": 720,
+  "responder_bytes": 1560,
+  "dns_names": [
+    "telemetry.example.test"
+  ]
+}

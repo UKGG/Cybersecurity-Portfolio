@@ -1,0 +1,12 @@
+{
+  "case": "LAB-INFRA-008",
+  "alerts": 3,
+  "hosts": [
+    "UBUNTU-LAB-01",
+    "WIN-LAB-01"
+  ],
+  "by_severity": {
+    "low": 1,
+    "medium": 2
+  }
+}

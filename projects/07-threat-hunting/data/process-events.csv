@@ -1,0 +1,6 @@
+UTC,DeviceName,AccountName,FileName,InitiatingProcessFileName,IsSigned,IsAdmin
+2026-12-13T14:00:00Z,WIN-LAB-01,alex,DemoHelper.exe,OfficeViewer.exe,false,false
+2026-12-13T14:02:00Z,WIN-LAB-02,jamie,TrustedUpdater.exe,services.exe,true,false
+2026-12-13T14:04:00Z,WIN-LAB-03,sam,DemoHelper.exe,OfficeViewer.exe,false,false
+2026-12-13T14:08:00Z,WIN-LAB-04,pat,ApprovedMacroHost.exe,OfficeViewer.exe,true,false
+2026-12-13T14:10:00Z,WIN-LAB-03,sam,AdminTool.exe,explorer.exe,true,true

@@ -1,0 +1,18 @@
+{
+  "case": "LAB-ID-001",
+  "total_signins": 7,
+  "account_failures": 4,
+  "account_successes": 2,
+  "failure_ips": [
+    "198.51.100.24"
+  ],
+  "success_ips": [
+    "203.0.113.77"
+  ],
+  "other_failed_accounts": [
+    "jamie.lee@example.test"
+  ],
+  "audit_file_reads": 1,
+  "user_validation_records": 1,
+  "containment_requested": 1
+}
