@@ -1,0 +1,47 @@
+// Project 01 — Identity compromise investigation
+// Synthetic lab data. Adapt table/column names to your Sentinel connector schema.
+
+// 1. Review recent sign-in activity for the account.
+SigninLogs
+| where TimeGenerated > ago(24h)
+| where UserPrincipalName =~ "alex.morgan@example.test"
+| project TimeGenerated, UserPrincipalName, IPAddress, Location,
+          AppDisplayName, ResultType, ResultDescription,
+          DeviceDetail, ConditionalAccessStatus
+| order by TimeGenerated asc
+
+// 2. Count failed and successful events by source address.
+// A burst of failures is a lead for investigation, not proof of compromise.
+SigninLogs
+| where TimeGenerated > ago(24h)
+| where UserPrincipalName =~ "alex.morgan@example.test"
+| summarize
+    Failed = countif(ResultType != "0"),
+    Successful = countif(ResultType == "0"),
+    FirstSeen = min(TimeGenerated),
+    LastSeen = max(TimeGenerated)
+  by IPAddress, Location
+| order by Failed desc
+
+// 3. Find identities with repeated failures followed by a success.
+// Tune the threshold and time window to your environment and baseline.
+SigninLogs
+| where TimeGenerated > ago(24h)
+| summarize
+    Failed = countif(ResultType != "0"),
+    Successful = countif(ResultType == "0"),
+    FirstEvent = min(TimeGenerated),
+    LastEvent = max(TimeGenerated)
+  by UserPrincipalName, IPAddress
+| where Failed >= 3 and Successful >= 1
+| order by Failed desc
+
+// 4. Review successful sign-ins from unfamiliar source addresses.
+// "Unfamiliar" requires an established baseline; this query is only a starting point.
+SigninLogs
+| where TimeGenerated > ago(7d)
+| where ResultType == "0"
+| summarize Events=count(), Apps=make_set(AppDisplayName),
+            FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated)
+  by UserPrincipalName, IPAddress, Location
+| order by LastSeen desc
