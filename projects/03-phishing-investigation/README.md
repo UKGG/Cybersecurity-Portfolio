@@ -26,3 +26,7 @@ A fictional accounts mailbox reports a message requesting invoice review. Sender
 **Expected conclusion:** suspicious phishing-like message; one delivered recipient and one quarantined recipient; no click observed in this limited trace. Absence of observed clicks is not proof of no interaction.
 
 **ATT&CK:** [T1566 — Phishing](https://attack.mitre.org/techniques/T1566/), [T1566.002 — Spearphishing Link](https://attack.mitre.org/techniques/T1566/002/) (hypothesis).
+
+## Additional hands-on lab case
+
+- [TryHackMe Sentinel — Microsoft impersonation phishing investigation](tryhackme-sentinel-microsoft-impersonation.md): observed email and firewall correlation using KQL; includes the phishing sample, query methodology, investigation timeline, mistakes corrected, impact limits and recommended escalation. This is a separate simulated lab exercise from LAB-PHISH-003.
